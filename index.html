@@ -16,9 +16,9 @@
     <main class="App">
       <header class="Header">
         <button class="DarkThemeToggle">
-          <span class="DarkThemeToggle__activate">تفعيل</span>
-          <span class="DarkThemeToggle__deactivate">إيقاف</span>
-          الوضع الليلي
+          <span class="DarkThemeToggle__activate">Enable</span>
+          <span class="DarkThemeToggle__deactivate">Disable</span>
+          Dark Mode
         </button>
         <div class="SocialLinks">
           <a href="https://www.facebook.com/m.abusre3" target="_blank" rel="noopener noreferrer">
@@ -42,22 +42,24 @@
 
       <div class="App__wrapper">
         <div class="TaskSearchBar">
-          <label for="search-input" class="TaskSearchBar__label"> قائمة المهام </label>
+          <label for="search-input" class="TaskSearchBar__label"> Todo List </label>
           <form class="TaskSearchBar__searchContent">
             <input
               id="search-input"
               class="TaskSearchBar__input"
               type="text"
-              placeholder="قم بإضافة مهمه..."
+              placeholder="Add a new task..."
               required
             />
-            <button class="TaskSearchBar__button">إضافة</button>
+            <button class="TaskSearchBar__button">Add</button>
           </form>
         </div>
 
         <div class="TaskList">
           <button class="TaskList__link">
-            <span class="show">إظهار</span><span class="hide">إخفاء</span> المهام المكتملة
+            <span class="show">Show</span>
+            <span class="hide">Hide</span>
+            Completed Tasks
           </button>
           <ul class="TaskList__list"></ul>
         </div>
@@ -66,22 +68,3 @@
     <script src="/scripts/index.js" type="module"></script>
   </body>
 </html>
-
-<!--
- TODO
-  ✅ Add dark mode functionality
-  ✅ add active state to darkModeToggle button (change color & text)
-  ✅ initData from localStorage
-    ✅ Dark Theme
-    ✅ Task list & Empty state
-  ✅ add task functionality
-    ✅ add task by button
-    ✅ add task by enter key
-  ✅ delete task functionality
-  ✅ complete task functionality
-  ✅ show completed tasks functionality
-  ✅ Accessibility
-  - Suggestions
-    - Edit task by clicking on it
-    - Arrange tasks by drag & drop
--->
